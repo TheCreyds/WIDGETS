@@ -31,7 +31,7 @@ input[type=range]{flex:1;min-width:0;height:4px;accent-color:#e9815d;cursor:poin
     <div class="info">
       <div class="label">NOW PLAYING</div>
       <div class="name" id="songName">Selecciona una canción</div>
-      <div class="sub" id="songCount">Playlist · 00 / 01</div>
+      <div class="sub" id="songCount">Jang SeoJun · 00 / 01</div>
     </div>
   </div>
   <div class="controls">
@@ -87,7 +87,7 @@ function loadSong(index, autoplay = false) {
   const list = validSongs();
   if (!list.length) {
     songName.textContent = "Añade los enlaces de las canciones";
-    songCount.textContent = "Playlist · 00 / 00";
+    songCount.textContent = "Jang SeoJun · 00 / 00";
     return;
   }
 
@@ -100,7 +100,7 @@ function loadSong(index, autoplay = false) {
 
   songName.textContent = song.title;
   songCount.textContent =
-    `NOIR · ${String(current + 1).padStart(2, "0")} / ${String(list.length).padStart(2, "0")}`;
+    `Jang SeoJun · ${String(current + 1).padStart(2, "0")} / ${String(list.length).padStart(2, "0")}`;
   toggle.textContent = "▶";
   seek.value = 0;
   elapsed.textContent = "0:00";
