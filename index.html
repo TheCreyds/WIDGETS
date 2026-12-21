@@ -31,7 +31,7 @@ input[type=range]{flex:1;min-width:0;height:4px;accent-color:#e9815d;cursor:poin
     <div class="info">
       <div class="label">NOW PLAYING</div>
       <div class="name" id="songName">Selecciona una canción</div>
-      <div class="sub" id="songCount">NOIR · 00 / 05</div>
+      <div class="sub" id="songCount">Playlist · 00 / 01</div>
     </div>
   </div>
   <div class="controls">
@@ -57,25 +57,9 @@ input[type=range]{flex:1;min-width:0;height:4px;accent-color:#e9815d;cursor:poin
 const songs = [
   {
     title: "Ash",
-    url: "https://raw.githubusercontent.com/TheCreyds/WIDGETS/main/Ash.mp3"
-  },
-  {
-    title: "Blue",
-    url: "https://raw.githubusercontent.com/TheCreyds/WIDGETS/main/Blue%20FINAL.mp3"
-  },
-  {
-    title: "Drunk On The Moment",
-    url: "https://raw.githubusercontent.com/TheCreyds/WIDGETS/main/Drunk%20On%20The%20Moment.mp3"
-  },
-  {
-    title: "In The Distance",
-    url: "https://raw.githubusercontent.com/TheCreyds/WIDGETS/main/In%20the%20distance.mp3"
-  },
-  {
-    title: "Never Let Me Go",
-    url: "https://raw.githubusercontent.com/TheCreyds/WIDGETS/main/Never%20Let%20me%20Go%20%28GOSPEL%29.mp3"
+    url: "https://raw.githubusercontent.com/TheCreyds/WIDGETS/main/Number One Boy.mp3"
   }
-];
+ ];
 
 /* No necesitas modificar el código que sigue. */
 const audio = document.getElementById("audio");
@@ -103,7 +87,7 @@ function loadSong(index, autoplay = false) {
   const list = validSongs();
   if (!list.length) {
     songName.textContent = "Añade los enlaces de las canciones";
-    songCount.textContent = "NOIR · 00 / 00";
+    songCount.textContent = "Playlist · 00 / 00";
     return;
   }
 
